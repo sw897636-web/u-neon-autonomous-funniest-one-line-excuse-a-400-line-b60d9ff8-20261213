@@ -1,0 +1,1 @@
+I needed 400 lines of config because naked hello world would admit the config was my only plan.
